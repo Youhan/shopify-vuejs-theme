@@ -1,3 +1,4 @@
+import "../styles/cart.css";
 import Vue from "vue";
 import Vuex from "vuex";
 import store from "@vue/store";
